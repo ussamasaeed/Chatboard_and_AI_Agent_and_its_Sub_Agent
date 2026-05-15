@@ -1,8 +1,8 @@
-# 🤖 ChatBoard AI Agent & Sub-Agent System
+# 🤖 ChatBot AI Agent & Sub-Agent System
 
 ## 📌 Overview
 
-ChatBoard AI Agent & Sub-Agent System is an advanced AI-powered platform designed to automate software development, AI project generation, and intelligent task execution using multiple collaborative AI agents.
+ChatBot AI Agent & Sub-Agent System is an advanced AI-powered platform designed to automate software development, AI project generation, and intelligent task execution using multiple collaborative AI agents.
 
 The project combines:
 
